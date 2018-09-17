@@ -9,7 +9,7 @@ A user opens the app and wants to evaluate different option strategies, to see w
 
 # Technical
 ## Models
-Stock Data Model  
+###Stock Data Model  
     var _open: String?  
     var _high: String?  
     var _low: String?  
@@ -18,7 +18,7 @@ Stock Data Model
     var _timeStamp: Date  
 - Will use Aplha Vantage API to populate this models
 
-Calculation Data Model  
+###Calculation Data Model  
     underlyingTicker: String?  
     underlyingPrice: String?  
     strikePrice: String?  
