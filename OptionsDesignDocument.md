@@ -9,7 +9,7 @@ A user opens the app and wants to evaluate different option strategies, to see w
 
 # Technical
 ## Models
-Stock Data Model
+Stock Data Model  
     var _open: String?  
     var _high: String?  
     var _low: String?  
@@ -18,23 +18,22 @@ Stock Data Model
     var _timeStamp: Date  
 - Will use Aplha Vantage API to populate this models
 
-Calculation Data Model
-    underlyingTicker: String?
-    underlyingPrice: String?
-    strikePrice: String?
-    strategyTitleLabel: String?
-    strategy: Double?
-    numOfContracts: String?
-    modificationTime: String?
-    expiryDate: String?
-    entryCost: String?
-    callPrice: String?
-    strategy: Double?
-    numOfContracts: String?
+Calculation Data Model  
+    underlyingTicker: String?  
+    underlyingPrice: String?  
+    strikePrice: String?  
+    strategyTitleLabel: String?  
+    strategy: Double?  
+    numOfContracts: String?  
+    modificationTime: String?  
+    expiryDate: String?  
+    entryCost: String?  
+    callPrice: String?  
+    strategy: Double?  
+    numOfContracts: String?  
 
 ## Views
 ## Controllers
-[What controllers will we need? What will they do?]
 ###SavedCalculation Controller
 -Tableview of previous calculations
 ###Calculator Controller
@@ -43,12 +42,12 @@ Calculation Data Model
 -Graphs of the profits/loss
 
 ## Other 
-Charts Library
-Alpha Vantage API
-AppDelegate/Delegate
-CoreData Model
-CoreData Helper
-Styling Assets(logo, colour palette)
+Charts Library  
+Alpha Vantage API  
+AppDelegate/Delegate  
+CoreData Model  
+CoreData Helper   
+Styling Assets(logo, colour palette)  
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
