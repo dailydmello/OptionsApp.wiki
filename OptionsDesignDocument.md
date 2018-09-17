@@ -9,7 +9,7 @@ A user opens the app and wants to evaluate different option strategies, to see w
 
 # Technical
 ## Models
-###Stock Data Model  
+### Stock Data Model  
     var _open: String?  
     var _high: String?  
     var _low: String?  
@@ -34,11 +34,11 @@ A user opens the app and wants to evaluate different option strategies, to see w
 
 ## Views
 ## Controllers
-###SavedCalculation Controller
+### SavedCalculation Controller
 -Tableview of previous calculations
-###Calculator Controller
+### Calculator Controller
 -Have the main screen where user can input stock and option data
-###GraphView Controller
+### GraphView Controller
 -Graphs of the profits/loss
 
 ## Other 
