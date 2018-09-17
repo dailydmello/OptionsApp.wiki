@@ -2,7 +2,6 @@
 The Options Tutor is an app that teaches novice traders about options trading. The app allows the user to save and simulate profits of various option strategies such as a long call, long put, naked call, and naked put.
 
 ## Audience
-[Who cares/uses it? Why?]
 People who want to learn about options trading can use this tool to practice and conduct proper research before implementing option strategies on real stocks with real money. Users must have a basic background in finance/stock trading and should be comfortable using terms such as profit, cost, break-even point, and risk. If not, don't worry, a few helpful links are provided in the help section. This app is open to any age group as this is a tool for simulation and no real trades are conducted.
 ​
 ## Experience
