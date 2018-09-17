@@ -50,19 +50,19 @@ CoreData Helper
 Styling Assets(logo, colour palette)  
 ​
 # Weekly Milestone
-## Week 4 - Usable Build
+## Week 1 - Usable Build
 - Build UI Views for Past Calcs/Calculator/Graph
 - Tableview
 - Develop viewcontrollers and models, hook up UI elements
 - Import API data properly into struct/dictionary
 - Develop calculation model 
 ​
-## Week 5 - Finish Features
+## Week 2 - Finish Features
 - Format calculation data for charts library to use and display
 - Implement coredata to have data persistence of calculations
 - Begin user testing
 ​
-## Week 6 - Polish
+## Week 3 - Polish
 - Fix crashes and continue user testing
 - Polish fonts, constraints, colours
 - Build and Ship to apple store
