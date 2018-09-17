@@ -9,9 +9,8 @@ A user opens the app and wants to evaluate different option strategies, to see w
 
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
 Stock Data Model
-    var _open: String?
+    var _open: String?//
     var _high: String?
     var _low: String?
     var _close: String?
@@ -54,7 +53,7 @@ Styling Assets(logo, colour palette)
 # Weekly Milestone
 ## Week 4 - Usable Build
 - Build UI Views for Past Calcs/Calculator/Graph
--Tableview
+- Tableview
 - Develop viewcontrollers and models, hook up UI elements
 - Import API data properly into struct/dictionary
 - Develop calculation model 
