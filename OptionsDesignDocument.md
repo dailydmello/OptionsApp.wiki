@@ -35,11 +35,11 @@ A user opens the app and wants to evaluate different option strategies, to see w
 ## Views
 ## Controllers
 ### SavedCalculation Controller
--Tableview of previous calculations
+Tableview of previous calculations
 ### Calculator Controller
--Have the main screen where user can input stock and option data
+Have the main screen where user can input stock and option data
 ### GraphView Controller
--Graphs of the profits/loss
+Graphs of the profits/loss
 
 ## Other 
 Charts Library  
