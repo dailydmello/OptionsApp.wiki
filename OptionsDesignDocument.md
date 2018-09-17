@@ -37,9 +37,9 @@ A user opens the app and wants to evaluate different option strategies, to see w
 ### SavedCalculation Controller
 Tableview of previous calculations
 ### Calculator Controller
-Have the main screen where user can input stock and option data
+User inputs stock and option data, and calculates cost/premium
 ### GraphView Controller
-Graphs of the profits/loss
+Graph of profit/loss, breakeven point, strike price
 
 ## Other 
 Charts Library  
