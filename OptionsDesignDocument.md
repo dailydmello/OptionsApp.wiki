@@ -18,7 +18,7 @@ A user opens the app and wants to evaluate different option strategies, to see w
     var _timeStamp: Date  
 - Will use Aplha Vantage API to populate this models
 
-###Calculation Data Model  
+### Calculation Data Model  
     underlyingTicker: String?  
     underlyingPrice: String?  
     strikePrice: String?  
