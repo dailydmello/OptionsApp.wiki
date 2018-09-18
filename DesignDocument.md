@@ -2,7 +2,7 @@
 The Options Tutor is an app that teaches novice traders about options trading. The app allows the user to save and simulate profits of various option strategies such as a long call, long put, naked call, and naked put.
 
 ## Audience
-People who want to learn about options trading can use this tool to practice and conduct proper research before implementing option strategies on real stocks with real money. Users must have a basic background in finance/stock trading and should be comfortable using terms such as profit, cost, break-even point, and risk. If not, don't worry, a few helpful links are provided in the help section. This app is open to any age group as this is a tool for simulation and no real trades are conducted.
+People who want to learn about options trading can use this tool to practice and conduct proper research before implementing option strategies on real stocks with real money. Users must have a basic background in finance/stock trading and be comfortable using terms such as profit, cost, break-even point, and risk. If not, don't worry, a few helpful links are provided in the help section. This app is open to any age group as this is a tool for simulation and no real trades are conducted.
 ​
 ## Experience
 A user opens the app and wants to evaluate different option strategies, to see which one will maximize/protect their profits. Through this app, they can assess which option strategy is best for them and make an informed choice. A graph/chart is produced that has all the profit/risk calculations done for you, ready to be analyzed. 
@@ -35,11 +35,11 @@ A user opens the app and wants to evaluate different option strategies, to see w
 ## Views
 [[images/Views.jpg]]
 ## Controllers
-### SavedCalculation Controller
+### Saved Calculation View Controller
 Tableview of previous calculations
-### Calculator Controller
+### Calculator View Controller
 User inputs stock and option data, and calculates cost/premium
-### GraphView Controller
+### Graph View Controller
 Graph of profit/loss, breakeven point, strike price
 
 ## Other 
