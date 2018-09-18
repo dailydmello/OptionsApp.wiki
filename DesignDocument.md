@@ -33,7 +33,7 @@ A user opens the app and wants to evaluate different option strategies, to see w
     numOfContracts: String?  
 
 ## Views
-[[Views.jpg]]
+[[images/Views.jpg]]
 ## Controllers
 ### SavedCalculation Controller
 Tableview of previous calculations
